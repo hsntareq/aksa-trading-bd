@@ -644,7 +644,7 @@ footer li a:hover{color:#fff}
   .photo-card .label h3{font-size:16.5px}
   .photo-card .label p{display:none}
   .arrow{width:38px;height:38px;right:12px;bottom:12px}
-  .service-grid,.listing-grid,.design-grid,.benefit-grid,.team-grid,.two-col,.bank-grid{grid-template-columns:1fr}
+  .service-grid,.listing-grid,.design-grid,.benefit-grid,.team-grid,.two-col,.bank-grid,.sitemap-grid{grid-template-columns:1fr}
   .project-grid,.portfolio-grid{grid-template-columns:1fr}
   .project.featured,.portfolio-grid .project.featured{grid-column:auto;aspect-ratio:4/3}
   .owner-card,.people-card,.custom-panel,form.enquiry{padding:26px 22px}
@@ -1685,11 +1685,11 @@ form.enquiry .btn svg{width:21px;height:21px}
   form.enquiry .btn{font-weight:100;font-size:18px}
 }
 
-/* enquiry send toggle: Contact Us (email) / Send to WhatsApp */
+/* enquiry send toggle: Contact Us (email) / WhatsApp */
 .send-toggle{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:24px;
   padding:6px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.78)}
 .send-toggle button{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;
-  gap:8px;min-height:52px;padding:10px 12px;border:0;border-radius:999px;background:transparent;
+  gap:8px;min-height:52px;padding:10px 12px;border:0;border-radius:999px;background:transparent;white-space:nowrap;
   font-family:inherit;font-weight:100;font-size:17.5px;letter-spacing:.02em;color:var(--navy);cursor:pointer;
   transition:color var(--dur-fast) var(--ease),background var(--dur) var(--ease),box-shadow var(--dur) var(--ease)}
 .send-toggle button svg{width:19px;height:19px;flex:none}
@@ -2997,7 +2997,7 @@ function contactPage(){
     '<p class="form-note" id="formError" role="alert" style="color:#B3261E;font-weight:600" hidden>Please add your name, mobile number and tick the consent box.</p>'+
     '<div class="send-toggle" role="group" aria-label="Choose how to send your enquiry">'+
      '<button type="button" data-send="email" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>Contact Us</button>'+
-     '<button type="button" data-send="whatsapp" aria-pressed="true">'+waSvg+'Send to WhatsApp</button></div>'+
+     '<button type="button" data-send="whatsapp" aria-pressed="true">'+waSvg+'WhatsApp</button></div>'+
     '<button class="btn btn-wa" id="f-submit" type="submit">'+waSvg+'<span>Send to WhatsApp</span></button>'+
     '<p class="form-note" id="f-note">Submitting opens WhatsApp with your enquiry ready to send — no account needed.</p>'+
    '</form></div>'+
