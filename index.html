@@ -307,16 +307,17 @@ nav.main a.active{font-weight:700}
 .reviews-dots button{width:11px;height:11px;border-radius:50%;border:0;padding:0;cursor:pointer;
   background:rgba(27,143,168,.28);transition:background .35s ease,transform .35s ease}
 .reviews-dots button.active{background:var(--teal);transform:scale(1.25)}
-.review{position:relative;overflow:hidden;background:linear-gradient(165deg,#FFFFFF 0%,#FCFBF6 58%,#F3F8F4 100%);
-  border:1px solid rgba(27,143,168,.16);border-radius:20px;padding:34px 30px 30px;
-  box-shadow:0 16px 38px rgba(12,45,58,.07),inset 0 1px 0 rgba(255,255,255,.9);
+/* flat white cards on the flat cream section — no shadow at all,
+   so nothing shows as a shadow-type band beneath the items */
+.review{position:relative;overflow:hidden;background:#fff;
+  border:1px solid rgba(27,143,168,.18);border-radius:20px;padding:34px 30px 30px;
+  box-shadow:none;
   display:flex;flex-direction:column}
 .review::before{content:"";position:absolute;top:0;left:30px;right:30px;height:3px;border-radius:0 0 4px 4px;
   background:linear-gradient(90deg,var(--teal),var(--teal2),rgba(143,216,232,.35))}
 .review-quote{font-family:var(--font-head);font-size:74px;line-height:.55;height:34px;
   color:rgba(27,143,168,.30);user-select:none}
-.stars{color:#F2A81D;letter-spacing:4px;font-size:17px;margin-top:6px;
-  text-shadow:0 2px 8px rgba(242,168,29,.28)}
+.stars{color:#F2A81D;letter-spacing:4px;font-size:17px;margin-top:6px}
 .review p{margin:16px 0 22px;font-size:17.5px;line-height:1.68;color:var(--ink);flex:1}
 .review .where{color:var(--teal);font-size:13.5px;font-weight:700;letter-spacing:.12em;
   text-transform:uppercase;padding-top:18px;border-top:1px solid rgba(27,143,168,.14)}
